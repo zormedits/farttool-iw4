@@ -17,7 +17,7 @@ Features Currently:
   
   Skies: replace the sky, then keyframe its rotation, horizon, brightness, tint, exposure and haze.
   
-  Visuals: built-in ReShade with depth fixed for MW2, so DOF, MXAO and SSR work. Effects are searchable, and there are lights and lens flares.
+  Visuals: built-in ReShade with depth fixed for MW2, so DOF, MXAO and SSR work. Effects are searchable, and there are lights and lens flares. Better sun + greenscreen fixes added in 1.4.0!
   
   Timeline: slow motion, bullet time and freeze spans.
   
@@ -26,4 +26,5 @@ Features Currently:
   Capture: record straight to video, or export to After Effects.
   
   Updates: checks for updates at startup and installs them in one click.
-  
+
+ 
