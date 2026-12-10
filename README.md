@@ -1,4 +1,4 @@
-Basically DRAG AND DROP the files inside of the rar into your iw4x or iw4m, and start up via CINETIME.exe
+Basically DRAG AND DROP the files inside of the rar into your iw4x, and start up via CINETIME.exe
 
 Message @zormedits on twitter if you're having any big issues!
 
